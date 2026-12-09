@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site BF Contabilidade (prévia)</title>
+<meta name="claude:search" content="Prévia do site institucional da BF Contabilidade e Consultoria Empresarial, escritório contábil de Pirapora/MG. Página única de apresentação, em azul-marinho, dourado e marfim, com quem somos, princípios, serviços por regime tributário, reforma tributária, dúvidas frequentes e contato.">
+<meta name="description" content="Contabilidade, tributos, departamento pessoal, abertura de empresas e planejamento tributário para empresas do Simples, Presumido e Real. Atendimento presencial em Pirapora/MG e online para todo o Brasil.">
+<meta name="theme-color" content="#070E1C">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="BF Contabilidade e Consultoria Empresarial">
+<meta property="og:description" content="Contabilidade com rigor técnico e visão de negócio. Pirapora/MG, atendimento presencial e online.">
+<meta property="og:image" content="img/previa-link.png">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon_32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5.0.8/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5.0.8/500-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cinzel@5.0.8/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5.0.8/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5.0.8/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5.0.8/600.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AccountingService","name":"BF Contabilidade e Consultoria Empresarial","legalName":"BETO FULGENCIO LTDA","taxID":"03.089.322/0001-47","telephone":"+55-38-3741-1075","email":"bfcontabilidade.consultoria@outlook.com","address":{"@type":"PostalAddress","streetAddress":"Rua Rotary, 198 – Aparecida","addressLocality":"Pirapora","addressRegion":"MG","postalCode":"39270-024","addressCountry":"BR"},"areaServed":"BR"}
+</script>
+<style>
+/* VOICE work: escritório contábil sofisticado e atual; publicidade técnica, moderada e discreta (NBC PG 01, itens 11 a 15)
+   IDEA duas gerações: a tradição (marinho e dourado, serifa) com o rigor de auditoria e a tecnologia (linhas finas, grade precisa)
+   PICTURE arcos concêntricos em filete dourado, derivados da curva da logo; cartão "Em destaque" com a reforma no topo
+   COLOUR marinho #0B1528/#070E1C, marfim #F4F0E6 (seção clara), dourado #C9A84C, dourado escuro #8A6A22 para texto no marfim
+   TYPE Playfair Display (títulos) + Montserrat (texto, a mesma do descritor da logo) + Cinzel só nos selos, como na logo
+   LAYOUT laptop: título largo à esquerda, cartão à direita; celular: uma coluna, menu em gaveta */
+:root{color-scheme:dark;--bg:#0B1528;--bg2:#070E1C;--panel:#101D36;--ink:#F2EFE6;--mute:#B4BCCB;--dim:#8E9AB0;--gold:#C9A84C;--gold2:#9C7A2E;--line:rgba(201,168,76,.28);--hair:rgba(242,239,230,.10);--ivory:#F4F0E6;--navy-ink:#0B1528;--gold-ink:#8A6A22;--serif:"Playfair Display",Georgia,serif;--sans:Montserrat,system-ui,sans-serif;--seal:Cinzel,Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(40px,5.6vw,76px)}
+h2{font-size:clamp(30px,3.6vw,48px)}
+h3{font-size:22px}
+h1 em,h2 em{font-style:italic;color:var(--gold)}
+p{margin:0}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:var(--bg);padding:8px 14px;border-radius:4px;z-index:50}
+.skip:focus{left:8px}
+.band{padding:clamp(64px,9vw,128px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--bg2)}
+.kick{font:600 12px var(--seal);letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.lead{font-size:17px;color:var(--mute);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:600 15px var(--sans);text-decoration:none;border:1px solid var(--gold);cursor:pointer;transition:background .2s,color .2s}
+.btn.pri{background:var(--gold);color:var(--bg)}
+.btn.pri:hover{background:#DBBE66}
+.btn.ghost{color:var(--gold);background:transparent}
+.btn.ghost:hover{background:rgba(201,168,76,.12)}
+.more{color:var(--gold);font-weight:600;font-size:14px;text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+.more:hover{text-decoration:underline;text-underline-offset:4px}
+.todo{background:#4A3A10;color:#F5D97A;padding:1px 8px;border-radius:3px;font-weight:600;font-size:.88em;font-style:normal;white-space:nowrap;font-family:var(--sans)}
+.preview{background:var(--gold);color:var(--bg);text-align:center;font-size:13px;font-weight:600;padding:7px 16px}
+
+header{position:sticky;top:0;z-index:30;background:rgba(7,14,28,.9);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+header.scrolled{border-bottom-color:var(--line);background:rgba(7,14,28,.97)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1240px;margin:0 auto;padding:12px max(5vw,16px);transition:padding .3s}
+header.scrolled .nav{padding-block:6px}
+.nav .logo img{height:60px;width:auto;transition:height .3s}
+header.scrolled .nav .logo img{height:48px}
+.menu{display:flex;align-items:center;gap:28px}
+.menu a{text-decoration:none;font-size:14px;font-weight:500;color:var(--mute)}
+.menu a:not(.btn):hover{color:var(--ink)}
+.menu .btn{min-height:42px;padding:0 20px;font-size:14px;color:var(--gold)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:999px;width:46px;height:46px;color:var(--gold);cursor:pointer;align-items:center;justify-content:center}
+.burger svg{width:22px;height:22px}
+.burger .i-close,.burger.on .i-open{display:none}
+.burger.on .i-close{display:block}
+
+.hero{position:relative;overflow:hidden;padding-top:clamp(56px,7vw,96px);padding-bottom:0}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,80px);align-items:center}
+.hero h1{margin-top:22px}
+.hero .lead{margin-top:26px;font-size:18px}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:38px}
+.rings{position:absolute;right:-12vw;top:-8vw;width:min(78vw,980px);opacity:.55;pointer-events:none}
+.feature{position:relative;background:linear-gradient(160deg,rgba(16,29,54,.92),rgba(7,14,28,.92));border:1px solid var(--line);padding:34px 34px 30px;backdrop-filter:blur(4px)}
+.feature::before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,168,76,.12);pointer-events:none}
+.feature h2{font-size:28px;margin-top:12px}
+.feature ol{list-style:none;padding:0;margin:22px 0 24px}
+.feature li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--hair);font-size:14px;color:var(--mute)}
+.feature li b{font-family:var(--serif);font-weight:500;font-size:19px;color:var(--gold)}
+.trust{margin-top:clamp(56px,7vw,96px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust ul{list-style:none;margin:0 auto;max-width:1240px;padding:22px 0;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;font:600 12px var(--seal);letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+.trust li{display:flex;align-items:center;gap:12px}
+.trust li::before{content:"";width:6px;height:6px;border:1px solid var(--gold);transform:rotate(45deg)}
+
+.sechead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 72px;align-items:end;margin-bottom:56px}
+.sechead h2{margin-top:16px}
+.num{font:italic 500 16px var(--serif);color:var(--gold)}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
+.about .lead+.lead{margin-top:18px}
+.about h2{margin-top:16px;margin-bottom:28px}
+.people{display:grid;gap:20px}
+.person{display:grid;grid-template-columns:96px minmax(0,1fr);gap:22px;align-items:center;border:1px solid var(--line);background:var(--panel);padding:22px}
+.photo{width:96px;height:96px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font:500 26px var(--serif);letter-spacing:.02em;color:var(--gold);background:radial-gradient(circle at 30% 30%,#1A2B4D,#0B1528)}
+.person h3{font-size:21px}
+.person .role{font-size:13px;color:var(--gold);font-weight:600;margin-top:4px}
+.person p{font-size:14px;color:var(--mute);margin-top:8px}
+
+.ivory{background:var(--ivory);color:var(--navy-ink);color-scheme:light}
+.ivory .kick{color:var(--gold-ink)}
+.ivory .lead{color:#3D4A63}
+.ivory h2 em{color:var(--gold-ink)}
+.mv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;margin-bottom:64px}
+.mv article{border-top:2px solid var(--gold);padding-top:22px}
+.mv b{font:600 12px var(--seal);letter-spacing:.24em;text-transform:uppercase;color:var(--gold-ink)}
+.mv p{font:500 clamp(21px,2.1vw,27px)/1.35 var(--serif);margin-top:14px}
+.vals .vals-t{font:600 12px var(--seal);letter-spacing:.24em;text-transform:uppercase;color:var(--gold-ink);border-top:2px solid var(--gold);padding-top:22px;margin:0 0 6px}
+.vals ol{list-style:none;margin:0;padding:0}
+.vals .vals-g{font:italic 500 24px/1.2 var(--serif);color:var(--navy-ink);margin:34px 0 2px;padding-bottom:14px;border-bottom:1px solid rgba(11,21,40,.28)}
+.vals .vals-t+.vals-g{margin-top:8px}
+.vals li{display:grid;grid-template-columns:48px minmax(0,.7fr) minmax(0,1fr) minmax(0,1.3fr);gap:8px 32px;align-items:baseline;padding:24px 0;border-bottom:1px solid rgba(11,21,40,.14)}
+.vals .num{font:italic 500 18px var(--serif);color:var(--gold-ink)}
+.vals h3{font-size:26px}
+.vals .pr{font:italic 500 18px/1.4 var(--serif);color:var(--navy-ink)}
+.vals p{font-size:15px;color:#3D4A63}
+
+.diff{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.diff article{background:var(--bg);padding:36px 34px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:20px}
+.diff svg{width:44px;height:44px;color:var(--gold)}
+.diff p{color:var(--mute);font-size:15px;margin-top:10px}
+
+.sit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.sit article{border:1px solid var(--line);background:var(--panel);padding:32px 30px;display:flex;flex-direction:column;gap:14px;transition:border-color .25s,transform .25s}
+.sit article:hover{border-color:var(--gold);transform:translateY(-3px)}
+.sit .q{font:600 12px var(--seal);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.sit p{color:var(--mute);font-size:15px}
+ul.dia{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:10px;font-size:14px}
+ul.dia li{padding-left:22px;position:relative}
+ul.dia li::before{content:"";position:absolute;left:2px;top:.6em;width:7px;height:7px;border:1px solid var(--gold);transform:rotate(45deg)}
+.sit .more{margin-top:auto;padding-top:10px}
+
+.reg{border-top:1px solid var(--line)}
+.reg .row{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1fr) minmax(0,1.1fr);gap:20px 56px;padding:34px 0;border-bottom:1px solid var(--hair);align-items:start}
+.reg h3 small{display:block;font:500 13px var(--sans);color:var(--dim);margin-top:8px;letter-spacing:0}
+.reg .sum{font-size:16px}
+
+.topic{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,96px);align-items:start}
+.topic h2{margin-top:16px}
+.topic .lead{margin-top:22px}
+.tl{display:grid;gap:12px}
+.yr{display:grid;grid-template-columns:66px minmax(0,1fr);gap:16px;align-items:center}
+.yr>b{font-family:var(--serif);font-weight:500;font-size:20px;color:var(--gold)}
+.bar{display:flex;height:42px;border-radius:2px;overflow:hidden;font-size:12px;font-weight:600;border:1px solid var(--hair)}
+.bar i{display:flex;align-items:center;padding:0 12px;font-style:normal;white-space:nowrap;overflow:hidden}
+.old{background:#24324F;color:var(--ink)}
+.new{background:var(--gold);color:var(--bg)}
+.yr p{grid-column:2;font-size:13px;color:var(--mute);margin-top:-6px}
+.legend{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:20px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:8px;vertical-align:-1px}
+.src{font-size:12px;color:var(--dim);margin-top:12px}
+ul.checks{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px;margin:28px 0 0;font-size:14px}
+ul.checks li{padding-left:22px;position:relative}
+ul.checks li::before{content:"";position:absolute;left:2px;top:.6em;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+
+.quote{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(32px,6vw,96px);align-items:center}
+.quote blockquote{margin:0;font:500 clamp(28px,3.4vw,46px)/1.22 var(--serif)}
+.quote blockquote em{color:var(--gold)}
+.quote figcaption{margin-top:24px;font-size:14px;color:var(--dim)}
+.quote .seal{max-width:280px;justify-self:center}
+
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:s;border-top:1px solid var(--line)}
+.steps li{padding:30px 26px 0 0}
+.steps li+li{padding-left:26px;border-left:1px solid var(--hair)}
+.steps li::before{counter-increment:s;content:"0" counter(s);display:block;font:italic 500 34px var(--serif);color:var(--gold);margin-bottom:12px}
+.steps p{color:var(--mute);font-size:15px;margin-top:10px}
+
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(36px,6vw,96px);align-items:start}
+.faq h2{margin-top:16px}
+.faq .lead{margin-top:20px}
+details{border-bottom:1px solid var(--hair)}
+details:first-child{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:center;padding:22px 0;font:500 19px/1.35 var(--serif)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:11px;height:11px;border-right:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:rotate(45deg) translate(-3px,-3px);transition:transform .25s}
+details[open] summary::after{transform:rotate(225deg)}
+details p{color:var(--mute);font-size:15px;padding:0 40px 24px 0;max-width:64ch}
+
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:start}
+.contact h2{margin-top:16px}
+.contact .lead{margin-top:22px}
+.card{border:1px solid var(--line);background:var(--panel);padding:36px}
+.card dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:16px 26px;margin:0;font-size:15px}
+.card dt{color:var(--gold);font-weight:600}
+.card dd{margin:0;overflow-wrap:anywhere}
+.priv{font-size:13px;color:var(--dim);margin-top:26px;max-width:56ch}
+
+footer{background:#050B16;color:var(--dim);font-size:13px;padding:56px max(5vw,16px) 40px}
+.foot{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:36px 48px}
+.foot img{height:56px;width:auto;margin-bottom:18px}
+.foot b{display:block;font:600 11px var(--seal);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.foot a{color:var(--mute);text-decoration:none}
+.foot a:hover{color:var(--ink)}
+.legal{max-width:1240px;margin:40px auto 0;padding-top:24px;border-top:1px solid var(--hair);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+.wa{position:fixed;right:18px;bottom:18px;z-index:20;display:flex;align-items:center;gap:10px;background:var(--gold);color:var(--bg);text-decoration:none;font-weight:600;font-size:14px;padding:0 18px 0 14px;min-height:52px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.wa svg{width:24px;height:24px}
+
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+
+@media(max-width:1020px){
+  header,header.scrolled{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(7,14,28,.98)}
+  .menu{position:fixed;inset:0 0 0 auto;width:min(86vw,360px);flex-direction:column;align-items:stretch;gap:0;background:var(--bg2);border-left:1px solid var(--line);padding:96px 28px 28px;transform:translateX(100%);visibility:hidden;transition:transform .3s,visibility .3s;z-index:40}
+  .menu.open{transform:none;visibility:visible;box-shadow:-20px 0 60px rgba(0,0,0,.5)}
+  .menu a:not(.btn){font:500 22px var(--serif);color:var(--ink);padding:14px 0;border-bottom:1px solid var(--hair)}
+  .menu .btn{margin-top:24px}
+  .burger{display:inline-flex;position:relative;z-index:45}
+  .hero .wrap,.about,.topic,.sechead,.quote,.contact,.faq,.mv{grid-template-columns:minmax(0,1fr)}
+  .sit,.diff{grid-template-columns:minmax(0,1fr)}
+  .vals li{grid-template-columns:40px minmax(0,1fr);gap:6px 16px}
+  .vals li>:nth-child(n+3){grid-column:2}
+  .reg .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .reg .row h3{grid-column:1/-1}
+  .steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .steps li:nth-child(3){padding-left:0;border-left:0}
+  .steps li{padding-bottom:28px}
+  .quote .seal{max-width:170px;order:-1;justify-self:start}
+  .foot{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .foot>div:first-child{grid-column:1/-1}
+  .trust ul{justify-content:flex-start}
+}
+@media(max-width:620px){
+  .nav .logo img{height:48px}
+  .reg .row,.steps,ul.checks,.foot{grid-template-columns:minmax(0,1fr)}
+  .steps li+li{padding-left:0;border-left:0;border-top:1px solid var(--hair)}
+  .diff article{grid-template-columns:minmax(0,1fr);padding:30px 24px}
+  .person{grid-template-columns:72px minmax(0,1fr);gap:16px;padding:18px}
+  .photo{width:72px;height:72px;font-size:20px}
+  .feature{padding:28px 22px}
+  .feature li{grid-template-columns:62px minmax(0,1fr)}
+  .yr{grid-template-columns:50px minmax(0,1fr);gap:10px}
+  .yr>b{font-size:16px}
+  .bar i{padding:0 7px;font-size:11px}
+  .card{padding:24px}
+  .card dl{grid-template-columns:minmax(0,1fr);gap:4px}
+  .card dd{margin-bottom:12px}
+  .wa span{display:none}
+  .wa{padding:0 14px}
+  details p{padding-right:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,.js .rv{transition:none!important;transform:none!important;opacity:1!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div class="preview">Prévia v3 – não publicado. Itens em destaque amarelo são pendências.</div>
+<header id="topo">
+  <div class="nav">
+    <a class="logo" href="#inicio" aria-label="BF Contabilidade – início"><img src="img/logo-horizontal-escuro.png" alt="BF Contabilidade e Consultoria Empresarial" width="1200" height="427"></a>
+    <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h10"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#sobre">Quem somos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#reforma">Reforma tributária</a>
+      <a href="#perguntas">Dúvidas</a>
+      <a href="#contato">Contato</a>
+      <a class="btn ghost" href="https://claude.ai/artifact/LaoCoCRGq6MCUc16XZmP5M" rel="noopener">Área do cliente</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="band hero" id="inicio">
+  <svg class="rings" viewBox="0 0 1000 1000" aria-hidden="true" fill="none">
+    <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9A84C" stop-opacity=".9"/><stop offset=".7" stop-color="#C9A84C" stop-opacity=".15"/><stop offset="1" stop-color="#C9A84C" stop-opacity="0"/></linearGradient></defs>
+    <g stroke="url(#rg)">
+      <circle cx="560" cy="440" r="420" stroke-width="1"/><circle cx="560" cy="440" r="360" stroke-width="1" opacity=".8"/>
+      <circle cx="560" cy="440" r="300" stroke-width="1" opacity=".6"/><circle cx="560" cy="440" r="240" stroke-width="1" opacity=".45"/>
+      <path d="M140 760C330 900 640 900 860 700" stroke-width="2" opacity=".9"/>
+      <path d="M560 0v1000M60 440h940" stroke-width=".6" opacity=".35"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div class="rv">
+      <p class="kick">Pirapora/MG · Atendimento presencial e online</p>
+      <h1>Contabilidade com rigor técnico e <em>visão de negócio.</em></h1>
+      <p class="lead">Toda empresa tem uma história contada em números. A BF une a tradição de <span class="todo">anos</span> anos de escritório ao olhar de auditoria da nova geração para que a sua seja contada com clareza: contabilidade em dia, tributos planejados e informação pronta para cada decisão, da rotina do mês à reforma tributária.</p>
+      <div class="acts">
+        <a class="btn pri" href="#contato">Agende uma conversa</a>
+        <a class="btn ghost" href="#servicos">Conheça os serviços</a>
+      </div>
+    </div>
+    <aside class="feature rv" aria-labelledby="destaque">
+      <p class="kick">Em destaque</p>
+      <h2 id="destaque">Reforma tributária: sua empresa está pronta para 2027?</h2>
+      <ol>
+        <li><b>2026</b><span>Ano de teste: CBS e IBS informados na nota fiscal.</span></li>
+        <li><b>2027</b><span>A CBS substitui o PIS e a Cofins; o IPI vai a zero (exceto para produtos também fabricados na Zona Franca de Manaus).</span></li>
+        <li><b>2029</b><span>Começa a troca gradual do ICMS e do ISS pelo IBS.</span></li>
+        <li><b>2033</b><span>Novo modelo completo: só CBS e IBS.</span></li>
+      </ol>
+      <a class="more" href="#reforma">Entenda o que muda <span aria-hidden="true">→</span></a>
+    </aside>
+  </div>
+  <div class="trust">
+    <ul aria-label="Quem atendemos">
+      <li>Simples Nacional</li><li>Lucro Presumido</li><li>Lucro Real</li><li>Terceiro setor</li><li>Produtor rural</li><li>Pessoa física</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="sobre">
+  <div class="wrap about">
+    <div class="rv">
+      <p class="kick">Quem somos</p>
+      <h2>Duas gerações, <em>um mesmo compromisso.</em></h2>
+      <p class="lead">A BF nasceu da experiência de José Humberto Fulgêncio, contador em Pirapora desde <span class="todo">ano</span>, que acompanha há décadas as empresas da região. Hoje o escritório é conduzido por Beto Fulgêncio, contador que vem da auditoria independente e estuda a fundo a reforma tributária.</p>
+      <p class="lead">Dessa combinação vem o nosso jeito de trabalhar: o conhecimento de quem vive o mercado local, o método de quem audita e ferramentas próprias que automatizam o repetitivo para sobrar tempo ao que exige análise.</p>
+    </div>
+    <div class="people rv">
+      <article class="person">
+        <div class="photo" aria-hidden="true">JHF</div>
+        <div><h3>José Humberto Fulgêncio</h3><p class="role">Contador · Fundador do escritório · <span class="todo">CRC-MG nº</span></p><p>Contabilidade empresarial e relacionamento com os clientes desde <span class="todo">ano</span>. <span class="todo">foto</span></p></div>
+      </article>
+      <article class="person">
+        <div class="photo" aria-hidden="true">BMF</div>
+        <div><h3>Beto Moreira Fulgêncio</h3><p class="role">Sócio · Contador · <span class="todo">CRC-MG nº</span></p><p>Auditoria contábil, tributos e planejamento tributário. Experiência em auditoria independente. Pós-graduando em Reforma Tributária. <span class="todo">foto</span></p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band ivory" id="principios">
+  <div class="wrap">
+    <div class="sechead rv"><div><p class="kick">Nossos princípios</p><h2>O que nos <em>define.</em></h2></div><p class="lead">Valores só fazem sentido quando aparecem no dia a dia. Por isso, ao lado de cada um, está o que ele significa na prática.</p></div>
+    <div class="mv rv">
+      <article><b>Missão</b><p>Transformar os números da empresa em informação confiável para decidir: cuidar da contabilidade com o rigor de quem audita, antecipar riscos e oportunidades e mostrar ao empresário, com clareza, o caminho mais seguro para o negócio crescer.</p></article>
+      <article><b>Visão</b><p>Ser, para cada cliente, o primeiro nome lembrado na hora de decidir, crescer ao lado deles de geração em geração e tornar a BF referência nacional em contabilidade consultiva, unindo confiança, ética, tecnologia e proximidade.</p></article>
+    </div>
+    <div class="vals rv">
+      <p class="vals-t">Valores</p>
+      <p class="vals-g">O que nos guia</p>
+      <ol>
+        <li><span class="num">i.</span><h3>Integridade</h3><p class="pr">Fazemos o certo, mesmo quando ninguém está olhando.</p><p>Toda orientação respeita a lei e as normas da profissão. Quando o atalho expõe a empresa a risco, dizemos não e mostramos o caminho correto.</p></li>
+        <li><span class="num">ii.</span><h3>Respeito</h3><p class="pr">Cada pessoa importa, e cada negócio tem a sua história.</p><p>Ouvimos antes de propor, respeitamos o tempo e a realidade de cada empresa e dedicamos o mesmo cuidado ao pequeno e ao grande.</p></li>
+        <li><span class="num">iii.</span><h3>Transparência</h3><p class="pr">Uma relação sem letras miúdas.</p><p>Serviços e honorários definidos por escrito. Se algo sai do previsto, você sabe na hora, já com a solução.</p></li>
+        <li><span class="num">iv.</span><h3>Compromisso</h3><p class="pr">Tratamos o seu problema como nosso.</p><p>Prazo combinado é prazo cumprido. As perguntas são respondidas e os assuntos, acompanhados até a conclusão.</p></li>
+        <li><span class="num">v.</span><h3>Evolução</h3><p class="pr">Quem orienta precisa estar sempre um passo à frente.</p><p>Estudo permanente da legislação, como a reforma tributária, revisão do próprio trabalho e abertura para ouvir críticas.</p></li>
+      </ol>
+      <p class="vals-g">Como trabalhamos</p>
+      <ol>
+        <li><span class="num">vi.</span><h3>Rigor</h3><p class="pr">Nenhum número sai daqui sem conferência.</p><p>Notas, declarações, extratos e guias são cruzados entre si antes de cada entrega, da mesma forma que o fisco cruza.</p></li>
+        <li><span class="num">vii.</span><h3>Independência</h3><p class="pr">A opinião técnica não muda para agradar.</p><p>Se uma operação traz risco, registramos por escrito, com a norma e o tamanho do risco, ainda que não seja a resposta esperada.</p></li>
+        <li><span class="num">viii.</span><h3>Antecipação</h3><p class="pr">A surpresa fica conosco, não com você.</p><p>Mudanças de faixa, de limite, de lei ou de prazo chegam antes do fato, com o efeito no caixa e o que fazer.</p></li>
+        <li><span class="num">ix.</span><h3>Clareza</h3><p class="pr">Só está pronto o que pode ser explicado.</p><p>Cada número vem com o porquê, em linguagem de empresário, inclusive quando a notícia não é boa.</p></li>
+        <li><span class="num">x.</span><h3>Sigilo</h3><p class="pr">O que é da sua empresa fica entre nós.</p><p>Acesso restrito e tratamento de dados conforme a LGPD.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sechead rv"><div><p class="kick">Por que a BF</p><h2>Tradição no atendimento, <em>método moderno.</em></h2></div><p class="lead">O que a sua empresa passa a ter quando a contabilidade é feita de perto: a atenção de quem conhece o seu negócio e o método de quem confere os números antes de entregá-los.</p></div>
+    <div class="diff rv">
+      <article><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="21" cy="21" r="12"/><path d="M30 30l10 10M15 21l4 4 8-8"/></svg><div><h3>Diagnóstico na chegada</h3><p>Toda empresa que chega passa por uma revisão completa de declarações, guias e cadastros. O que precisa de ajuste é corrigido antes que vire autuação, e o tributo pago a maior é identificado para voltar ao caixa.</p></div></article>
+      <article><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 38h32M12 38V22M20 38V14M28 38V24M36 38V10"/></svg><div><h3>Acompanhamento que não espera o vencimento</h3><p>Débitos, certidões, certificados digitais, limites do Simples e mudanças na lei são acompanhados por nós de forma contínua, sem você precisar pedir. O aviso chega antes, com o que fazer.</p></div></article>
+      <article><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="8" y="10" width="32" height="24" rx="2"/><path d="M18 40h12M24 34v6M14 22h8M14 27h14M30 18l4 4-4 4"/></svg><div><h3>Decisão com números na mesa</h3><p>Antes de uma decisão importante, como a escolha do regime tributário, uma alteração no quadro societário ou o reflexo de uma operação no resultado da empresa, você recebe o cenário simulado com os seus números e um parecer por escrito.</p></div></article>
+      <article><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 22h14M18 28h9M24 36l3 3 6-7"/></svg><div><h3>Números que se sustentam</h3><p>Por trás de cada saldo, um documento. Por trás de cada número, uma explicação. Uma contabilidade feita com método e pronta para ser examinada.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="servicos">
+  <div class="wrap">
+    <div class="sechead rv">
+      <div><p class="kick">Por onde começar</p><h2>Qual é a <em>sua situação?</em></h2></div>
+      <p class="lead">Quatro pontos de partida frequentes. Se a sua situação for outra, a conversa começa do mesmo modo: entendendo a empresa.</p>
+    </div>
+    <div class="sit rv">
+      <article>
+        <p class="q">Vou abrir uma empresa</p>
+        <h3>Abertura com o regime certo desde o primeiro mês</h3>
+        <p>Antes do registro, comparamos os regimes para a sua atividade e definimos o enquadramento mais adequado.</p>
+        <ul class="dia"><li>Contrato social, Junta Comercial e CNPJ</li><li>Inscrições e licenças de funcionamento</li><li>Definição entre recolher a CBS e o IBS dentro ou fora do DAS</li></ul>
+        <a class="more" href="#contato">Quero abrir minha empresa <span aria-hidden="true">→</span></a>
+      </article>
+      <article>
+        <p class="q">Quero trocar de contador</p>
+        <h3>Transição com revisão do passado</h3>
+        <p>Recebemos os arquivos do escritório anterior e revisamos os últimos períodos antes de assumir, para você saber o que herdou.</p>
+        <ul class="dia"><li>Revisão das apurações e obrigações recentes</li><li>Lista de pendências e prazos para regularizar</li><li>Identificação de tributos pagos a maior</li></ul>
+        <a class="more" href="#contato">Quero trocar de contador <span aria-hidden="true">→</span></a>
+      </article>
+      <article>
+        <p class="q">Vou deixar de ser MEI</p>
+        <h3>Desenquadramento planejado, sem aumento inesperado de imposto</h3>
+        <p>Calculamos quando o limite do MEI será ultrapassado, o que muda no recolhimento e qual é o regime tributário mais adequado ao seu faturamento.</p>
+        <ul class="dia"><li>Comunicação de desenquadramento</li><li>Simulação dos tributos no novo regime</li><li>Notas fiscais e folha ajustadas desde o mês certo</li></ul>
+        <a class="more" href="#contato">Estou saindo do MEI <span aria-hidden="true">→</span></a>
+      </article>
+      <article>
+        <p class="q">Preciso de uma auditoria</p>
+        <h3>Credibilidade para apresentar os seus números</h3>
+        <p>Exame das demonstrações contábeis conforme as normas brasileiras de auditoria, com relatório para apresentar a bancos, sócios, investidores ou compradores.</p>
+        <ul class="dia"><li>Auditoria ou revisão limitada das demonstrações contábeis</li><li>Auditoria interna: controles, processos e riscos</li><li>Procedimentos acordados sobre contas específicas</li><li>Due diligence e laudo de avaliação para compra, venda, cisão ou saída de sócio</li></ul>
+        <a class="more" href="#contato">Quero auditar minha empresa <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" style="padding-top:0">
+  <div class="wrap">
+    <div class="sechead rv"><div><p class="kick">Rotina contábil</p><h2>Acompanhamento <em>mês a mês.</em></h2></div><p class="lead">Mais do que entregar guias: em todo atendimento, a contabilidade é analisada e transformada em informação para as decisões do seu negócio.</p></div>
+    <div class="reg rv">
+      <div class="row">
+        <h3>Simples Nacional<small>Tributação unificada sobre o faturamento</small></h3>
+        <p class="sum">Empresa que cresce com planejamento cresce com tranquilidade. Com a BF, o empresário do Simples Nacional entende os números da própria empresa, acompanha cada novo patamar de faturamento e decide os próximos passos do negócio com informação.</p>
+        <ul class="dia"><li>Apuração de todos os tributos da empresa</li><li>Contabilidade completa, com análise dos indicadores econômicos e financeiros</li><li>Planejamento tributário, com comparativo anual entre os regimes</li><li>Projeção da alíquota e do limite de faturamento para os meses seguintes</li><li>Acompanhamento do Fator R, quando a atividade permite</li><li>Avaliação, a cada semestre, entre recolher a CBS e o IBS dentro ou fora do DAS</li></ul>
+      </div>
+      <div class="row">
+        <h3>Lucro Presumido<small>Tributação sobre margem de lucro fixada em lei</small></h3>
+        <p class="sum">Lucro se constrói no dia a dia e se confirma nos números. Com a BF, a empresa do Lucro Presumido acompanha o próprio resultado ao longo do ano e escolhe, com segurança, o regime tributário mais adequado a cada fase.</p>
+        <ul class="dia"><li>Apuração de todos os tributos da empresa</li><li>Contabilidade completa, com análise dos indicadores econômicos e financeiros</li><li>Planejamento tributário, com comparativo anual entre os regimes</li></ul>
+      </div>
+      <div class="row">
+        <h3>Lucro Real<small>Tributação sobre o lucro efetivo</small></h3>
+        <p class="sum">Quem conhece o próprio resultado decide melhor. Com a BF, a empresa do Lucro Real enxerga o lucro ao longo do ano, e não apenas no balanço: planeja o imposto antes do fechamento e conta com a contabilidade em cada decisão do negócio.</p>
+        <ul class="dia"><li>Apuração de todos os tributos da empresa</li><li>Contabilidade completa, com análise dos indicadores econômicos e financeiros</li><li>Planejamento tributário, com comparativo anual entre os regimes</li><li>Definição entre apuração trimestral e anual, conforme a sazonalidade do resultado</li></ul>
+      </div>
+      <div class="row">
+        <h3>Terceiro setor<small>Associações, fundações e entidades sem fins lucrativos</small></h3>
+        <p class="sum">Quem dirige uma entidade quer dedicar o tempo à causa. A BF cuida dos números para que a entidade esteja sempre em dia, com contas claras e a confiança de associados, parceiros e da comunidade que atende.</p>
+        <ul class="dia"><li>Contabilidade conforme as normas das entidades sem fins lucrativos</li><li>Acompanhamento dos requisitos de imunidade e isenção tributária</li><li>Prestação de contas a associados, financiadores e órgãos públicos</li></ul>
+      </div>
+      <div class="row">
+        <h3>Departamento pessoal<small>Folha e rotinas trabalhistas</small></h3>
+        <p class="sum">Por trás de toda empresa que cresce há uma equipe que confia nela. Com a BF, a folha de pagamento e as rotinas trabalhistas correm no prazo, e cada decisão sobre pessoas é tomada com informação.</p>
+        <ul class="dia"><li>Folha, pró-labore, encargos e eSocial</li><li>Admissões, férias e rescisões</li><li>Custo de cada contratação simulado antes da decisão</li></ul>
+      </div>
+      <div class="row">
+        <h3>Pessoa física<small>Profissionais, sócios e famílias</small></h3>
+        <p class="sum">O Imposto de Renda preparado ao longo do ano, não às pressas no fim do prazo, e orientação para as decisões patrimoniais da família.</p>
+        <ul class="dia"><li>Declaração de Imposto de Renda</li><li>Carnê-leão, aluguéis e ganho de capital</li><li>Orientação em heranças e doações</li><li>Planejamento para o ano seguinte</li></ul>
+      </div>
+      <div class="row">
+        <h3>Produtor rural<small>Pessoa física ou empresa rural</small></h3>
+        <p class="sum">No campo, bom resultado também se colhe no planejamento. Seja qual for a produção e o tamanho da propriedade, a BF acompanha o produtor rural o ano inteiro, para que ele chegue ao fechamento sem surpresa com o imposto e decida o futuro do negócio com os números na mão.</p>
+        <ul class="dia"><li>Livro caixa, LCDPR e resultado da atividade rural no Imposto de Renda</li><li>ITR e contribuições sobre a comercialização da produção</li><li>Comparativo entre produzir como pessoa física ou como empresa</li><li>Reforma tributária: quando o produtor passa a recolher IBS e CBS</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="reforma">
+  <div class="wrap topic">
+    <div class="rv">
+      <p class="kick">Reforma tributária</p>
+      <h2>O que muda para a sua empresa <em>a partir de 2027.</em></h2>
+      <p class="lead">PIS, Cofins, ICMS e ISS dão lugar a dois tributos: a CBS, federal, que entra em 2027, e o IBS, de estados e municípios, que substitui o ICMS e o ISS aos poucos até 2033. O IPI fica com alíquota zero (exceto para produtos também fabricados na Zona Franca de Manaus), e surge o Imposto Seletivo sobre produtos prejudiciais à saúde e ao meio ambiente. Para a empresa, muda a nota fiscal, o preço, o crédito e, no Simples, a escolha de recolher IBS e CBS dentro ou fora do DAS.</p>
+      <p class="lead" style="color:var(--ink)">Com a BF, a sua empresa atravessa a transição sabendo o que muda no preço, na nota fiscal e no caixa, antes de cada etapa.</p>
+      <ul class="checks">
+        <li>Cadastro dos produtos com a nova classificação tributária</li>
+        <li>Simulação do impacto na margem e no preço</li>
+        <li>Avaliação, no Simples, entre recolher a CBS e o IBS dentro ou fora do DAS</li>
+        <li>Análise do efeito da reforma em contratos de longo prazo</li>
+      </ul>
+      <div class="acts"><a class="btn ghost" href="#contato">Avaliar a minha empresa</a></div>
+    </div>
+    <div class="rv">
+      <div class="tl" role="list" aria-label="Calendário da reforma tributária">
+        <div class="yr" role="listitem"><b>2026</b><div class="bar"><i class="old" style="flex:96">Tributos atuais</i><i class="new" style="flex:4"></i></div><p>Ano de teste: CBS 0,9% e IBS 0,1% informados na nota, compensáveis.</p></div>
+        <div class="yr" role="listitem"><b>2027</b><div class="bar"><i class="old" style="flex:55">ICMS e ISS</i><i class="new" style="flex:45">CBS</i></div><p>PIS e Cofins acabam; entra a CBS, com o IBS ainda em teste (0,1%). IPI zerado (exceto produtos também fabricados na Zona Franca). Em 2028 segue igual.</p></div>
+        <div class="yr" role="listitem"><b>2029</b><div class="bar"><i class="old" style="flex:50">ICMS e ISS 90%</i><i class="new" style="flex:50">CBS + IBS</i></div><p>Começa a redução gradual do ICMS e do ISS.</p></div>
+        <div class="yr" role="listitem"><b>2030</b><div class="bar"><i class="old" style="flex:44">80%</i><i class="new" style="flex:56">CBS + IBS</i></div></div>
+        <div class="yr" role="listitem"><b>2031</b><div class="bar"><i class="old" style="flex:38">70%</i><i class="new" style="flex:62">CBS + IBS</i></div></div>
+        <div class="yr" role="listitem"><b>2032</b><div class="bar"><i class="old" style="flex:32">60%</i><i class="new" style="flex:68">CBS + IBS</i></div></div>
+        <div class="yr" role="listitem"><b>2033</b><div class="bar"><i class="new" style="flex:100">Só CBS e IBS</i></div><p>ICMS e ISS extintos.</p></div>
+      </div>
+      <div class="legend"><span><i class="old"></i>Tributos atuais</span><span><i class="new"></i>CBS e IBS</span></div>
+      <p class="src">Base: Emenda Constitucional 132/2023 e Lei Complementar 214/2025. Barras ilustram a transição, não as alíquotas.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <figure class="wrap quote rv" style="margin:0 auto">
+    <img class="seal" src="img/simbolo.png" alt="Símbolo da BF Contabilidade: monograma BF com caduceu" width="512" height="451">
+    <div>
+      <blockquote>Número sem explicação não ajuda ninguém. <em>Na BF, cada guia, cada balanço e cada prazo vem com o porquê.</em></blockquote>
+      <figcaption>— Beto Fulgêncio, sócio da BF Contabilidade</figcaption>
+    </div>
+  </figure>
+</section>
+
+<section class="band" id="como">
+  <div class="wrap">
+    <div class="sechead rv"><div><p class="kick">Como trabalhamos</p><h2>Do primeiro contato <em>à rotina do mês.</em></h2></div><p class="lead">Quatro etapas, cada uma com uma entrega definida.</p></div>
+    <ol class="steps rv">
+      <li><h3>Primeira conversa</h3><p>Começa por ouvir: a empresa, o momento e o que preocupa você. Você sai com uma proposta clara do que será feito.</p></li>
+      <li><h3>Implantação</h3><p>Você recebe um diagnóstico da empresa: o que está em ordem, o que precisa de ajuste e o que pode ser recuperado.</p></li>
+      <li><h3>Rotina mensal</h3><p>Todo mês, as guias e os números chegam com explicação: o que mudou, por que mudou e o que fazer.</p></li>
+      <li><h3>Acompanhamento</h3><p>Limites, prazos e mudanças na lei acompanhados por nós, e conversas periódicas para planejar os próximos passos.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band alt" id="perguntas">
+  <div class="wrap faq">
+    <div class="rv">
+      <p class="kick">Dúvidas frequentes</p>
+      <h2>Antes de <em>conversarmos.</em></h2>
+      <p class="lead">Se a sua dúvida não estiver aqui, fale conosco.</p>
+      <div class="acts"><a class="btn ghost" href="#contato">Falar com a BF</a></div>
+    </div>
+    <div class="rv">
+      <details><summary>Vocês atendem empresas de outras cidades e estados?</summary><p>Sim. Atendemos presencialmente em Pirapora e, a distância, empresas de qualquer lugar do Brasil. Documentos, guias e reuniões funcionam por meio digital.</p></details>
+      <details><summary>Quanto custam os honorários?</summary><p>Depende do regime, do porte, do volume de notas e dos serviços contratados. Depois do diagnóstico, você recebe uma proposta por escrito com os serviços, a periodicidade e o valor de cada um.</p></details>
+      <details><summary>Como funciona a troca de contador?</summary><p>A troca pode ser feita em qualquer mês do ano. Com a sua autorização, solicitamos ao escritório anterior os arquivos e documentos e revisamos os últimos períodos antes de assumir. Você recebe a lista do que encontramos e do que precisa ser regularizado.</p></details>
+      <details><summary>Que documentos preciso enviar todo mês?</summary><p>Depende da atividade. No início do trabalho você recebe uma lista sob medida e um dia combinado para o envio. Sempre que possível, buscamos as informações direto nos sistemas oficiais, para você enviar menos.</p></details>
+      <details><summary>Como sei se a minha empresa está no regime tributário mais adequado?</summary><p>Comparando os regimes com os números da própria empresa. Fazemos esse comparativo na chegada e o repetimos todo ano, porque faturamento, margem e folha mudam, e o regime mais adequado pode mudar junto.</p></details>
+      <details><summary>A reforma tributária já muda algo para a minha empresa em 2027?</summary><p>Sim. Em 2027 o PIS e a Cofins dão lugar à CBS, o que altera a nota fiscal, o preço e o crédito. No Simples Nacional, a empresa passa a escolher, a cada semestre, se recolhe a CBS e o IBS dentro ou fora do DAS. Avaliamos o efeito para o seu caso antes de cada etapa.</p></details>
+      <details><summary>Tenho impostos em atraso. Vocês ajudam a regularizar?</summary><p>Sim. Levantamos todos os débitos, mostramos as opções de pagamento e de parcelamento e acompanhamos a empresa até a regularização e a emissão das certidões.</p></details>
+      <details><summary>Vocês fazem auditoria?</summary><p>Sim. A BF faz auditoria independente e revisão limitada das demonstrações contábeis de empresas de capital fechado de pequeno e médio porte e de entidades sem fins lucrativos, como associações, fundações e condomínios. Também realizamos auditoria interna, procedimentos acordados, due diligence e laudo de avaliação.</p></details>
+      <details><summary>Vocês atendem pessoa física, produtor rural e entidades sem fins lucrativos?</summary><p>Sim. Para a pessoa física, fazemos a declaração de Imposto de Renda, o carnê-leão e a apuração de ganho de capital, e orientamos em heranças e doações. Para o produtor rural, cuidamos do livro caixa, do LCDPR, do Imposto de Renda da atividade rural e do ITR. Para associações e fundações, fazemos a contabilidade e as prestações de contas.</p></details>
+      <details><summary>Sou MEI. Vale a pena falar com vocês?</summary><p>Vale, principalmente se o faturamento está perto do limite ou se você pretende contratar. Calculamos o momento certo de sair do MEI e qual é o regime tributário mais adequado para a sua empresa.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contato">
+  <div class="wrap contact">
+    <div class="rv">
+      <p class="kick">Contato</p>
+      <h2>Vamos conversar sobre <em>a sua empresa.</em></h2>
+      <p class="lead">Conte-nos o momento da sua empresa. A primeira conversa é para ouvir, e o retorno vem em horário comercial.</p>
+      <div class="acts"><a class="btn pri" href="mailto:bfcontabilidade.consultoria@outlook.com?subject=Contato%20pelo%20site">Enviar e-mail</a><a class="btn ghost" href="tel:+553837411075">Ligar</a></div>
+      <p class="priv">Os dados enviados são usados só para responder ao seu contato, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018).</p>
+    </div>
+    <div class="card rv">
+      <dl>
+        <dt>Telefones</dt><dd>(38) 3741-1075<br><span class="todo">celular do Beto</span> <span class="todo">celular do José Humberto</span></dd>
+        <dt>WhatsApp</dt><dd><span class="todo">número a definir</span></dd>
+        <dt>E-mail</dt><dd><a href="mailto:bfcontabilidade.consultoria@outlook.com">bfcontabilidade.consultoria@outlook.com</a></dd>
+        <dt>Endereço</dt><dd>Rua Rotary, 198 – Aparecida<br>Pirapora/MG – CEP 39270-024<br><a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Rotary+198+Aparecida+Pirapora+MG" rel="noopener" target="_blank">Como chegar <span aria-hidden="true">→</span></a></dd>
+        <dt>Horário</dt><dd><span class="todo">a confirmar</span></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot">
+    <div>
+      <img src="img/logo-horizontal-escuro.png" alt="BF Contabilidade e Consultoria Empresarial" width="1200" height="427" loading="lazy">
+      <p>Contabilidade com rigor técnico e visão de negócio. Pirapora/MG, atendimento presencial e online.</p>
+    </div>
+    <div><b>Navegação</b><ul><li><a href="#sobre">Quem somos</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#reforma">Reforma tributária</a></li><li><a href="#perguntas">Dúvidas</a></li></ul></div>
+    <div><b>Contato</b><ul><li><a href="tel:+553837411075">(38) 3741-1075</a></li><li><a href="mailto:bfcontabilidade.consultoria@outlook.com">E-mail</a></li><li>Rua Rotary, 198 – Pirapora/MG</li></ul></div>
+    <div><b>Acesso</b><ul><li><a href="https://claude.ai/artifact/LaoCoCRGq6MCUc16XZmP5M" rel="noopener">Área do cliente</a></li><li>Política de privacidade <span class="todo">página</span></li></ul></div>
+  </div>
+  <div class="legal">
+    <p>BETO FULGENCIO LTDA · CNPJ 03.089.322/0001-47 · Registro no CRC-MG <span class="todo">nº da organização</span> · Responsável técnico: <span class="todo">nome e CRC</span></p>
+    <p>© 2027 BF Contabilidade</p>
+  </div>
+</footer>
+
+<a class="wa" href="#contato" aria-label="WhatsApp (número a definir)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp</span></a>
+
+<script>
+(function(){
+  var d=document.documentElement;d.classList.add('js');
+  var h=document.getElementById('topo');
+  function sc(){h.classList.toggle('scrolled',window.scrollY>24)}
+  sc();window.addEventListener('scroll',sc,{passive:true});
+  var b=document.querySelector('.burger'),m=document.getElementById('menu');
+  function close(){m.classList.remove('open');b.classList.remove('on');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Abrir menu')}
+  b.addEventListener('click',function(){var o=m.classList.toggle('open');b.classList.toggle('on',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')});
+  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
