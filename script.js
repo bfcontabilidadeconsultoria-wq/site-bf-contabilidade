@@ -279,12 +279,39 @@
   destinos.forEach(([, s]) => visor.observe(s));
 
   /* ---- Formulário ----
-     Não há servidor: o envio abre o WhatsApp da pessoa escolhida com a mensagem pronta.
-     Os números ficam no index.html, no campo "Com quem você gostaria de falar?". */
+     Não há servidor: o envio abre o WhatsApp do sócio responsável com a mensagem pronta.
+     Produtor rural → José Humberto; demais situações → Beto. */
   const form = $('#formulario');
   const aviso = $('.aviso-envio');
+  const direcionamento = $('#direcionamento');
+  const responsavel = (assunto) => (
+    assunto === 'Produtor rural'
+      ? {
+          nome: 'José Humberto',
+          sigla: 'JH',
+          numero: '5538988164235',
+          cargo: 'Fundador · Especialista em contabilidade para o produtor rural',
+        }
+      : {
+          nome: 'Beto Fulgêncio',
+          sigla: 'BF',
+          numero: '5538992011617',
+          cargo: 'Sócio Administrador · Especialista na área tributária e empresarial',
+        }
+  );
+  function atualizarDirecionamento() {
+    const val = form.assunto.value;
+    if (!val) { direcionamento.hidden = true; direcionamento.innerHTML = ''; return; }
+    const p = responsavel(val);
+    direcionamento.innerHTML = `<span class="dir-selo" aria-hidden="true">${p.sigla}</span><span class="dir-corpo"><span class="dir-etiqueta">Atendimento direcionado</span><span><strong>${p.nome}</strong> — ${p.cargo}</span></span>`;
+    direcionamento.hidden = false;
+  }
+  form.assunto.addEventListener('change', atualizarDirecionamento);
 
-  $$('[data-assunto]').forEach((a) => a.addEventListener('click', () => { form.assunto.value = a.dataset.assunto; }));
+  $$('[data-assunto]').forEach((a) => a.addEventListener('click', () => {
+    form.assunto.value = a.dataset.assunto;
+    atualizarDirecionamento();
+  }));
 
   form.fone.addEventListener('input', () => {
     const d = form.fone.value.replace(/\D/g, '').slice(0, 11);
@@ -325,17 +352,17 @@
     Object.keys(regras).forEach(mostrarErro);
     const primeiro = Object.keys(regras).find(falta);
     if (primeiro) { form[primeiro].focus(); return; }
-    const pessoa = $('[name=com]:checked', form);
+    const pessoa = responsavel(form.assunto.value);
     const texto = [
-      `Olá, ${pessoa.dataset.nome}. Meu nome é ${form.nome.value.trim()} e conheci a BF Contabilidade pelo site.`,
+      `Olá, ${pessoa.nome}. Meu nome é ${form.nome.value.trim()} e conheci a BF Contabilidade pelo site.`,
       '',
       `*Telefone:* ${form.fone.value}`,
       `*Situação:* ${form.assunto.value}`,
       `*Mensagem:* ${form.mensagem.value.trim()}`,
     ].join('\n');
-    const endereco = `https://wa.me/${pessoa.value}?text=${encodeURIComponent(texto)}`;
+    const endereco = `https://wa.me/${pessoa.numero}?text=${encodeURIComponent(texto)}`;
     open(endereco, '_blank', 'noopener');
-    aviso.textContent = `Abrimos o WhatsApp de ${pessoa.dataset.nome} com a sua mensagem pronta. Para concluir, basta enviá-la por lá. `;
+    aviso.textContent = `Abrimos o WhatsApp de ${pessoa.nome} com a sua mensagem pronta. Para concluir, basta enviá-la por lá. `;
     const a = document.createElement('a');
     a.href = endereco;
     a.target = '_blank';

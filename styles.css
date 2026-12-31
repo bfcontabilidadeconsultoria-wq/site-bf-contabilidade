@@ -419,6 +419,13 @@ html:not(.com-js) .so-js{display:none}
 .campo :is(input,select,textarea):focus{outline:0;border-color:var(--marinho);box-shadow:0 0 0 3px rgb(201 168 76/.45)}
 .formulario .botao{width:100%;min-height:56px;font-size:1.125rem}
 .formulario .botao:focus-visible{outline-color:var(--marinho)}
+.direcionamento{display:flex;align-items:center;gap:14px;margin-top:6px;padding:14px 16px;border-radius:10px;background:var(--marinho);color:var(--claro);font-size:.9375rem;line-height:1.4;box-shadow:0 10px 24px -14px rgb(11 21 40/.5);animation:entrar-card .28s var(--curva) both}
+.direcionamento[hidden]{display:none}
+.dir-selo{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid rgb(201 168 76/.55);background:rgb(201 168 76/.12);color:var(--dourado);font-weight:600;font-size:.875rem;letter-spacing:.04em}
+.dir-corpo{display:grid;gap:2px}
+.dir-etiqueta{font-size:.6875rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--dourado)}
+.direcionamento strong{font-weight:600;color:#fff}
+@keyframes entrar-card{from{opacity:0;transform:translateY(6px)}}
 .aviso-envio{font-size:1rem;color:var(--marinho)}
 .aviso-envio:empty{display:none}
 .aviso-envio a{display:inline-flex;align-items:center;min-height:44px;color:var(--marinho);font-weight:500;text-decoration:underline;text-underline-offset:5px}
