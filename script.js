@@ -303,7 +303,7 @@
     const val = form.assunto.value;
     if (!val) { direcionamento.hidden = true; direcionamento.innerHTML = ''; return; }
     const p = responsavel(val);
-    direcionamento.innerHTML = `<span class="dir-selo" aria-hidden="true">${p.sigla}</span><span class="dir-corpo"><span class="dir-etiqueta">Atendimento direcionado</span><span><strong>${p.nome}</strong> — ${p.cargo}</span></span>`;
+    direcionamento.innerHTML = `<span class="dir-selo" aria-hidden="true">${p.sigla}</span><span class="dir-corpo"><span class="dir-etiqueta">Ao enviar, será encaminhado para</span><span><strong>${p.nome}</strong> — ${p.cargo}</span></span>`;
     direcionamento.hidden = false;
   }
   form.assunto.addEventListener('change', atualizarDirecionamento);
